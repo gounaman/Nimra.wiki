@@ -17,7 +17,7 @@ Nimra (in Ar. : نمرة) means "number" in Arabic.
 
 Nimra is a standalone HTML/CSS/JS application that has no dependencies on outside frameworks or libraries.   However, it does import a Google Arabic font.
 
-Nimra Basic supports elementary arithmetic and basic mathematical calculations in Arabic.
+Nimra supports elementary arithmetic and basic mathematical calculations in Arabic.
 
 End-users can toggle the keypad between English and Arabic.
 

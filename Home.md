@@ -1,4 +1,4 @@
-![nimra interface](https://nicalabela.files.wordpress.com/2021/07/nimra.png)
+![nimra interface](https://notquitemoi.files.wordpress.com/2021/08/screenshot-94.png)
 
 
 Welcome to the Nimra wiki!

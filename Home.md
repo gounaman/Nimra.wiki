@@ -45,8 +45,5 @@ This is a private property that uses a “row” concept to keep track of the LT
 
 It also uses a “column” concept to keep track of the order (such as, 123) in which numerals appear in any given row.
 
-Nimra does not employ the JS eval function.
+For security and performance reasons, Nimra does not employ the JS eval function.
 
-
-
-#  #  #

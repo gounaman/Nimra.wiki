@@ -39,7 +39,7 @@ Tokenizer accepts only a defined subset of ASCII printable characters as values.
 
 Unsupported characters currently include ! # $ & ' : ; < = > ? @ `] ↑ ^ ← _ ¬ { } | () and most Latin script characters. 
 
-Tokenizer’s primary internal data structure is named token. 
+Tokenizer’s primary internal data structure is named `token`. 
 
 This is a private property that uses a “row” concept to keep track of the LTR order of the elements that comprise an arithmetic expression.
 

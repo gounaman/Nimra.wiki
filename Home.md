@@ -3,8 +3,15 @@
 
 Welcome to the Nimra wiki!
 
-Description
+**Introduction**
 
+The W3C (an Internet standards body) is slowly updating its specification for displaying Arabic mathematical expressions using HTML -- [see](https://www.w3.org/TR/alreq/).
+
+Currently gap analysis is being performed to determine how "Arabic" numbers are used across the range of countries and languages that employ Arabic number notation (including Urdu and Farsi).  
+
+It is hoped that Nimra -- which is free and open source -- can be of some use to further this overall effort, as well as serve as a pedagogical for students learning Arabic arithmetic.
+
+**Description**
 
 Nimra (in Ar. : نمرة) means "number" in Arabic.
 
